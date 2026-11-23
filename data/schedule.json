@@ -4,7 +4,7 @@
   "source": "https://www.sgu.ru/schedule/knt/do/111",
   "calendar_source": "https://www.sgu.ru/schedule/knt",
   "source_updated": "26.10.2026",
-  "fetched_at": "2026-11-20T11:10:21+00:00",
+  "fetched_at": "2026-11-23T12:04:06+00:00",
   "initial_snapshot": false,
   "week_calendar": [
     {
@@ -369,8 +369,16 @@
       "title": "Иностранный (англ.) язык",
       "teacher": "Алексеева Дина Алексеевна",
       "location": "12 корпус, 125 комната"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:00",
+      "kind": "Зачет",
+      "title": "ФИЗИЧЕСКАЯ КУЛЬТУРА И СПОРТ",
+      "teacher": "Кудрявцева Елена Владимировна",
+      "location": "12 корпус, 302 комната"
     }
   ],
   "changes": [],
-  "changes_at": "2026-11-20T11:10:21+00:00"
+  "changes_at": "2026-11-23T12:04:06+00:00"
 }
